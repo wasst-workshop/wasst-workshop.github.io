@@ -127,9 +127,11 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--security); outl
   align-items: center;
   max-width: 1000px;
   margin: 0 auto;
-  padding: 88px 24px 92px;
+  padding: 60px 24px 88px;
   text-align: center;
 }
+.hero-logo { display: block; margin-bottom: 18px; }
+.hero-logo img { display: block; width: clamp(200px, 24vw, 290px); height: auto; }
 .hero-venue { font-size: 18px; font-weight: 500; color: var(--muted); }
 .hero-venue a { color: var(--ink); font-weight: 700; text-decoration-thickness: 2px; text-underline-offset: 4px; text-decoration-color: var(--security); }
 .hero h1 { margin-top: 22px; }
